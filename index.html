@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Thing Today</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Landing Screen -->
+    <div id="landing" class="screen active">
+        <div class="content">
+            <h1 class="title">One Thing Today</h1>
+            <p class="subtitle">One small thing is enough.</p>
+            <button class="btn-primary" onclick="showEnergySelection()">Start</button>
+        </div>
+    </div>
+
+    <!-- Energy Selection Screen -->
+    <div id="energy-selection" class="screen">
+        <div class="content">
+            <h2 class="question">How does your energy feel today?</h2>
+            <div class="energy-options">
+                <button class="btn-energy" onclick="selectEnergy('low')">Low</button>
+                <button class="btn-energy" onclick="selectEnergy('okay')">Okay</button>
+                <button class="btn-energy" onclick="selectEnergy('high')">High</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Task Display Screen -->
+    <div id="task-display" class="screen">
+        <div class="content">
+            <div class="task-container">
+                <p class="task-text" id="task-text"></p>
+            </div>
+            <div class="task-actions">
+                <button class="btn-action" onclick="completeTask()">I did it</button>
+                <button class="btn-action secondary" onclick="generateNewTask()">Give me a different one</button>
+                <button class="btn-action secondary" onclick="skipTask()">Not today</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Completion Screen -->
+    <div id="completion" class="screen">
+        <div class="content">
+            <div class="completion-message">
+                <p class="completion-text">That's enough for today.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
